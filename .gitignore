@@ -1,0 +1,14 @@
+# Secrets
+.env
+
+# Environnements et caches Python
+venv*/
+__pycache__/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Données (confidentielles ou volumineuses)
+data/raw/*
+data/rejected/*
+!data/raw/.gitkeep
+!data/rejected/.gitkeep
